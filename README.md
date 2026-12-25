@@ -1,3 +1,8 @@
+## Обязательное ядро (для DLL-модов)
+
+| Архив | Что делает | Размер |
+|---|---|---|
+| [FHDNative_v1.4.0.zip](https://github.com/Wolker2/FHD_Launcher-Update/releases/latest/download/FHDNative_v1.4.0.zip) | Единое ядро FHDNative (`FHDCore.dll` + `version.dll`) для работы всех DLL-модов | 43.6 KB |
 # FHD-моды для «Космических рейнджеров HD: Революция»
 
 FHD-моды для улучшения и комфорта игры в **Space Rangers HD: A War Apart**.
